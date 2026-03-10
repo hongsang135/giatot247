@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Giá Tốt Mỗi Ngày</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- SITE HEADER (fixed) -->
+  <header class="site-header" role="navigation">
+    <div class="container header-inner">
+      <a href="#hero" class="logo" data-scroll-target="hero" aria-label="Giá Tốt Mỗi Ngày — Về đầu trang">
+        <img src="images/icons/logo.png" alt="Giá Tốt Mỗi Ngày logo" />
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#campaigns" data-scroll-target="campaigns">Ưu đãi</a></li>
+          <li><a href="#highlands" data-scroll-target="highlands">Highlands</a></li>
+          <!-- Shopee nav temporarily hidden
+          <li><a href="#shopee" data-scroll-target="shopee">Shopee</a></li>
+          -->
+          <li><a href="#faq" data-scroll-target="faq">FAQ</a></li>
+          <li><a href="#" id="nav-search">Tìm kiếm</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- SEARCH OVERLAY (hidden by default) -->
+  <div id="search-overlay" class="search-overlay" hidden aria-hidden="true">
+    <div class="search-inner" role="dialog" aria-modal="true" aria-label="Tìm kiếm ưu đãi">
+      <button id="search-close" class="search-close" aria-label="Đóng tìm kiếm">×</button>
+      <input id="search-input" class="search-input" type="search" placeholder="Tìm mã, thương hiệu hoặc ưu đãi..." />
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <header class="hero" id="hero" role="banner">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="container hero__content">
+      <h1 class="hero__title">Giá Tốt Mỗi Ngày</h1>
+      <p class="hero__subtitle">Trang tổng hợp voucher mới nhất</p>
+      <div class="hero__actions">
+        <!-- <button class="btn-primary" id="hero-cta">Nhận ưu đãi ngay</button> -->
+        <!-- <a class="btn-secondary" href="#faq" aria-label="Tìm hiểu thêm">Tìm hiểu</a> -->
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- CAMPAIGNS WRAPPER -->
+    <section id="campaigns" class="campaigns container">
+      <!-- HIGHLANDS CAMPAIGN -->
+      <section id="highlands" class="campaign-section campaign--highlands reveal" aria-labelledby="hl-title">
+        <!-- Campaign banner is clickable and keyboard-accessible (button) -->
+        <!-- <button class="campaign-banner" data-campaign-btn="highlands" aria-label="Highlands — Nhận ưu đãi">
+          <img src="images/highlands/buy1Get1_newMem.png" alt="Highlands Coffee banner" loading="lazy" width="600" height="900" />
+          <span class="banner-cta">Lấy mã ngay</span>
+        </button> -->
+        <div class="campaign-body">
+          <h2 id="hl-title">Highlands Coffee – Ưu đãi đang áp dụng</h2>
+          <!-- <p class="lead">Sưu tầm mã giảm giá, dùng trong app hoặc tại quầy. Áp dụng theo điều kiện và thời hạn của chương trình.</p> -->
+
+          <div class="voucher-grid">
+            <!-- Voucher card 1 -->
+            <article class="voucher-card" data-campaign="highlands">
+              <img class="voucher-card__img" src="images/highlands/buy1Get1Milktea.png" alt="Voucher Mua 1 Tặng 1" loading="lazy" width="88" height="88" />
+              <div class="voucher-card__body">
+                <h3 class="voucher-card__title">Mua 1 tặng 1 MilkTea</h3>
+                <p class="voucher-card__desc">Mua 01 ly cỡ lớn, khách hàng được tặng 01 ly Trà sữa bất kì cỡ vừa.</p>
+                <div class="voucher-card__actions">
+                  <button class="btn-primary" data-campaign-btn="highlands">Lấy mã ngay</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Voucher card 2 -->
+            <article class="voucher-card" data-campaign="highlands">
+              <img class="voucher-card__img" src="images/highlands/buyLGetMPhindi.png" alt="Voucher Mua 1 Tặng 1" loading="lazy" width="88" height="88" />
+              <div class="voucher-card__body">
+                <h3 class="voucher-card__title">Mua 1 trà, tặng 1 Phindi</h3>
+                <p class="voucher-card__desc">Mua 01 ly cỡ lớn, khách hàng được tặng 01 ly cỡ nhỏ.</p>
+                <div class="voucher-card__actions">
+                  <button class="btn-primary" data-campaign-btn="highlands">Lấy mã ngay</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Voucher card 3 -->
+            <article class="voucher-card" data-campaign="highlands">
+              <img class="voucher-card__img" src="images/highlands/buy2Get1.png" alt="Voucher Mua 2 Tặng 1" loading="lazy" width="88" height="88" />
+              <div class="voucher-card__body">
+                <h3 class="voucher-card__title">Mua 2 tặng 1</h3>
+                <p class="voucher-card__desc">Mua 02 ly cỡ lớn (có thể khác dòng), Khách hàng được tặng thêm 01 ly bất kỳ cỡ nhỏ​</p>
+                <div class="voucher-card__actions">
+                  <button class="btn-primary" data-campaign-btn="highlands">Lấy mã ngay</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Voucher card 4 -->
+            <article class="voucher-card" data-campaign="highlands">
+              <img class="voucher-card__img" src="images/highlands/discount40K.png" alt="Voucher Giảm 40k" loading="lazy" width="88" height="88" />
+              <div class="voucher-card__body">
+                <h3 class="voucher-card__title">Giảm 40k cho hóa đơn 169K</h3>
+                <p class="voucher-card__desc">Giảm 40.000 VNĐ, cho hóa đơn từ 169.000 VNĐ.</p>
+                <div class="voucher-card__actions">
+                  <button class="btn-primary" data-campaign-btn="highlands">Lấy mã ngay</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Voucher card 5 -->
+            <article class="voucher-card" data-campaign="highlands">
+              <img class="voucher-card__img" src="images/highlands/buy3Get1.png" alt="Voucher Mua 3 Tặng 1" loading="lazy" width="88" height="88" />
+              <div class="voucher-card__body">
+                <h3 class="voucher-card__title">Mua 3 tặng 1</h3>
+                <p class="voucher-card__desc">Mua 03 ly cỡ vừa hoặc lớn (có thể khác dòng), Khách hàng được tặng thêm 01 ly bất kỳ cỡ nhỏ.</p>
+                <div class="voucher-card__actions">
+                  <button class="btn-primary" data-campaign-btn="highlands">Lấy mã ngay</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Voucher card 5 -->
+            <article class="voucher-card" data-campaign="highlands">
+              <img class="voucher-card__img" src="images/highlands/discount30K.png" alt="Voucher Giảm 30k" loading="lazy" width="88" height="88" />
+              <div class="voucher-card__body">
+                <h3 class="voucher-card__title">Giảm 30k cho hóa đơn 135K</h3>
+                <p class="voucher-card__desc">Giảm 30.000 VNĐ, cho hóa đơn từ 135.000 VNĐ</p>
+                <div class="voucher-card__actions">
+                  <button class="btn-primary" data-campaign-btn="highlands">Lấy mã ngay</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Voucher card 6 -->
+            <article class="voucher-card" data-campaign="highlands">
+              <img class="voucher-card__img" src="images/highlands/freeCake.png" alt="Voucher Tặng bánh" loading="lazy" width="88" height="88" />
+              <div class="voucher-card__body">
+                <h3 class="voucher-card__title">Tặng bánh ngon cho hóa đơn 109K</h3>
+                <p class="voucher-card__desc">Tặng 1 Bánh ngon, cho hóa đơn từ 109.000 VNĐ</p>
+                <div class="voucher-card__actions">
+                  <button class="btn-primary" data-campaign-btn="highlands">Lấy mã ngay</button>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SHOPEE CAMPAIGN (temporarily commented out)
+  <section id="shopee" class="campaign-section campaign--shopee reveal" aria-labelledby="sp-title">
+        <div class="campaign-banner">
+          <img src="images/shopee/banner.svg" alt="Shopee banner" loading="lazy" width="1200" height="300" />
+        </div>
+        <div class="campaign-body">
+          <h2 id="sp-title">Shopee – Ưu đãi đang áp dụng</h2>
+          <p class="lead">Mã giảm giá và mã hoàn tiền cho đơn hàng trên Shopee. Kiểm tra điều kiện trước khi sử dụng.</p>
+
+          <div class="voucher-grid">
+            <article class="voucher-card" data-campaign="shopee">
+              <img class="voucher-card__img" src="images/shopee/voucher-1.svg" alt="Voucher Giảm 50k" loading="lazy" width="88" height="88" />
+              <div class="voucher-card__body">
+                <h3 class="voucher-card__title">Giảm 50.000đ</h3>
+                <p class="voucher-card__desc">Áp dụng cho đơn hàng từ 300.000đ. Số lượng có hạn.</p>
+                <div class="voucher-card__actions">
+                  <button class="btn-primary" data-campaign-btn="shopee">Lấy mã ngay</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="voucher-card" data-campaign="shopee">
+              <img class="voucher-card__img" src="images/shopee/voucher-2.svg" alt="Voucher Giảm 10%" loading="lazy" width="88" height="88" />
+              <div class="voucher-card__body">
+                <h3 class="voucher-card__title">Giảm 10% (tối đa 30k)</h3>
+                <p class="voucher-card__desc">Áp dụng cho nhiều shop tham gia. Kiểm tra trang sản phẩm.</p>
+                <div class="voucher-card__actions">
+                  <button class="btn-primary" data-campaign-btn="shopee">Lấy mã ngay</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="voucher-card" data-campaign="shopee">
+              <img class="voucher-card__img" src="images/shopee/voucher-3.svg" alt="Voucher Hoàn tiền" loading="lazy" width="88" height="88" />
+              <div class="voucher-card__body">
+                <h3 class="voucher-card__title">Hoàn tiền ShopeePay</h3>
+                <p class="voucher-card__desc">Hoàn tiền tối đa 20% cho giao dịch thanh toán bằng ShopeePay.</p>
+                <div class="voucher-card__actions">
+                  <button class="btn-primary" data-campaign-btn="shopee">Lấy mã ngay</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      -->
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="container faq-section reveal" aria-labelledby="faq-title">
+      <h2 id="faq-title">Câu hỏi thường gặp</h2>
+      <div class="faq-list">
+        <div class="faq-item" data-index="0">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-0">Voucher dùng như thế nào?</button>
+          <div id="faq-0" class="faq-answer" hidden>
+            <p>Chỉ cần click vào nút "Lấy mã ngay" và làm theo hướng dẫn trên Zalo và lưu lại voucher sau đó sử dụng tại quầy.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-index="1">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-1">Có mất phí không?</button>
+          <div id="faq-1" class="faq-answer" hidden>
+            <p>Trang chỉ tổng hợp ưu đãi từ các chiến dịch của đối tác. Các bạn săn mã và sử dụng. Không mất bất kỳ loại phí nào.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-index="2">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-2">Có cần đăng nhập app không?</button>
+          <div id="faq-2" class="faq-answer" hidden>
+            <p>Đối với lần lấy mã đầu tiên, bạn cần cung cấp thông tin cho Highlands Zalo. Những lần sau thì không cần nữa.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-index="3">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-3">Mã có giới hạn thời gian không?</button>
+          <div id="faq-3" class="faq-answer" hidden>
+            <p>Hầu hết mã có thời hạn và giới hạn số lượt. Vui lòng kiểm tra điều kiện áp dụng trên từng mã.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand">Giá Tốt Mỗi Ngày</div>
+      <div class="disclaimer">Trang tổng hợp ưu đãi số 1</div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
